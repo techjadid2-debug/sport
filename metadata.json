@@ -1,0 +1,6 @@
+{
+  "name": "Sport Oyoq Kiyimlari Do'koni",
+  "description": "Sport oyoq kiyimlari sotuvchi zamonaviy internet do'koni. Sun'iy intellekt maslahatchisi, buyurtmalar tarixi va to'lov tizimi integratsiyasi bilan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
